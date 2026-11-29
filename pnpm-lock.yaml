@@ -58,7 +58,7 @@ importers:
         version: 0.3.0(node-fetch@3.3.2)
       mapbox-gl:
         specifier: ^3.32.0
-        version: 3.35.1
+        version: 3.36.0
       maplibre-gl:
         specifier: ^6.11.2
         version: 6.19.0
@@ -1544,8 +1544,8 @@ packages:
   magicast@0.5.5:
     resolution: {integrity: sha512-UicdXN8zQ3JHlxVq+28afMXPr1z7WNY6+7EJnzTdQWkTAlMLF5fNCCKxJHBQwGaNGR11581EiQmQzx73+MvszA==}
 
-  mapbox-gl@3.35.1:
-    resolution: {integrity: sha512-WqktvmKocW5oGbyc7tYHYJAsZzfSqpSqqALZhLec/459IP6l8nSrk5fNaBUF2KcuZNanTM2OwMWG0FP2vJuxiQ==}
+  mapbox-gl@3.36.0:
+    resolution: {integrity: sha512-hW22K2W+rMsxf2Xbs0RjgpDSC5mmQ2QRQGOVIsEff37wL9g7W0X3aIIPeVAWV/QEbOm/haxTv0mJW+SMDMa+Pw==}
 
   maplibre-gl@6.19.0:
     resolution: {integrity: sha512-3bOrnfddggUYudLGJFsYFvqulUyvSxy4iQzd/uURI7ZhgYEZifdSrECujRSghaCpc+v/ZsFI0Y6ZsGSilEtE+w==}
@@ -3466,7 +3466,7 @@ snapshots:
       '@babel/types': 7.29.8
       source-map-js: 1.2.2
 
-  mapbox-gl@3.35.1: {}
+  mapbox-gl@3.36.0: {}
 
   maplibre-gl@6.19.0:
     dependencies:
